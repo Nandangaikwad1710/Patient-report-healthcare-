@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIFELINE- Your Health, Our Priority</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- You might link to a Google Font here, e.g., <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> -->
+    <script>
+        const navToggle = document.createElement('button');
+        navToggle.className = 'nav-toggle';
+        navToggle.innerHTML = '&#9776;';
+        document.querySelector('nav').appendChild(navToggle);
+      
+        navToggle.onclick = function() {
+          document.querySelector('nav ul').classList.toggle('active');
+        };
+
+        function goToPage(){
+            window.location.href="/Users/nandanankushgaikwad/Desktop/Hackathon/appointment.html";
+        }
+      </script>
+      
+</head>
+<body>
+
+    <header>
+        
+            <div class="container"> <!-- Use a container for width limiting and centering -->
+                <div class="logo">
+                    <img src="logo.png" alt="ONZORG Logo"> <!-- You'd need a logo image -->
+                    <span>LIFELINE</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="/Users/nandanankushgaikwad/Desktop/Hackathon/index.html">Home</a></li>
+                        <li><a href="https://lifelinehospitalmumbai.in/about.html">About Us</a></li>
+                        <li><a href="https://lifelinehospitalmumbai.in/mamography.html">Services</a></li>
+                        <li><a href="https://www.dmhospital.org/doctors-profile">Find a Doctor</a></li>
+                        <li><a href="https://lifelinehospitalmumbai.in/contacts.html">Contact</a></li>
+                        <li><a href="/Users/nandanankushgaikwad/Desktop/Hackathon/form.html">Patient Report Generator</a></li>
+                    </ul>
+                </nav>
+            </div>
+        
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Your Health,<br>Our Priority</h1>
+                    <p>We are dedicated to providing the best medical care and services to our community.</p>
+                    <button class="btn primary-btn">Learn More</button>
+                </div>
+                <div class="hero-image">
+                    <img src="doctors-group.jpg" alt="Group of doctors"> <!-- Image of doctors -->
+                </div>
+            </div>
+        </section>
+
+        <section class="latest-news">
+            <div class="container">
+                <h2>Latest Medical News</h2>
+                <div class="news-cards-grid">
+                    <div class="news-card">
+                        <div class="icon-placeholder"></div> <!-- Placeholder for an icon -->
+                        <h3>New Discoveries in Cardiology</h3>
+                        <p>Read about the latest advancements in heart health treatments.</p>
+                        <a href="https://www.novonordisk.com/" class="read-more">Read More &gt;</a>
+                    </div>
+                    <div class="news-card">
+                        <div class="icon-placeholder"></div>
+                        <h3>Understanding Telemedicine</h3>
+                        <p>Learn how virtual consultations are changing healthcare access.</p>
+                        <a href="https://www.ncbi.nlm.nih.gov/books/NBK45440/" class="read-more">Read More &gt;</a>
+                    </div>
+                    <div class="news-card">
+                        <div class="icon-placeholder"></div>
+                        <h3>Healthy Living Tips for Seniors</h3>
+                        <p>Practical advice for maintaining health and wellness in later life.</p>
+                        <a href="https://www.niddk.nih.gov/health-information/weight-management/healthy-eating-physical-activity-for-life/health-tips-for-older-adults" class="read-more">Read More &gt;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="our-services">
+            <div class="container">
+                <h2>Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <div class="icon-circle"></div> <!-- Placeholder for an icon -->
+                        <h3>Primary Care</h3>
+                    </div>
+                    <div class="service-item">
+                        <div class="icon-circle"></div>
+                        <h3>Specialty Care</h3>
+                    </div>
+                    <div class="service-item">
+                        <div class="icon-circle"></div>
+                        <h3>Emergency Services</h3>
+                    </div>
+                    <!-- ... more services ... -->
+                </div>
+            </div>
+        </section>
+
+        <section class="appointment-banner">
+            <div class="container">
+                <h2>Book An Appointment Today</h2>
+                <button class="btn secondary-btn" onclick="goToPage()">Schedule Now</button>
+            </div>
+        </section>
+
+        <section class="find-doctor">
+            <div class="container">
+                <h2>Find for Doctor</h2>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search by name, specialty, or location...">
+                    <button class="btn search-btn">Search</button>
+                </div>
+                <div class="doctor-profiles-grid">
+                    <div class="doctor-profile-card">
+                        <img src="doctor-placeholder.jpg" alt="Dr. Olivia Chen">
+                        <h3>Our Doctors</h3>
+                        
+                        <a href="https://www.dmhospital.org/doctors-profile" class="view-profile">View Profile</a>
+                    </div>
+                </div>
+                    
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <p>123 Medical Ave, Health City, HC 12345</p>
+                    <p>Phone: (123) 456-7890</p>
+                    <p>Email: info@onzorg.com</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <!-- Placeholder for social media icons -->
+                        <a href="#">FB</a> <a href="#">TW</a> <a href="#">LI</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 ONZORG. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

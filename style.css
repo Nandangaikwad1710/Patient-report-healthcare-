@@ -1,0 +1,594 @@
+header {
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex; /* Aligns logo and nav horizontally */
+    justify-content: space-between; /* Puts space between them */
+    align-items: center; /* Vertically centers them */
+    max-width: 1200px; /* Limits content width */
+    margin: 0 auto; /* Centers the container */
+    padding: 0 20px;
+}
+
+/* Basic Reset & Box Sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif; /* If using Google Fonts */
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f8f8; /* A very light background */
+}
+
+/* Reusable container for content width */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.logo img {
+    height: 40px; /* Adjust logo size */
+    margin-right: 10px;
+}
+
+nav ul {
+    list-style: none; /* Removes bullet points */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Aligns nav items horizontally */
+}
+
+nav ul li {
+    margin-left: 30px; /* Space between nav items */
+}
+
+nav ul li a {
+    text-decoration: none; /* Removes underline */
+    color: #555;
+    font-weight: 500;
+    transition: color 0.3s ease; /* Smooth hover effect */
+}
+
+nav ul li a:hover {
+    color: #007bff; /* Example hover color */
+}
+
+.hero-section {
+    background-color: #f8f9fa; /* Light background */
+    padding: 80px 0;
+}
+
+.hero-section .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    flex-wrap: wrap; /* Allows items to wrap on smaller screens */
+}
+
+.hero-content {
+    flex: 1; /* Takes up available space */
+    padding-right: 40px;
+    max-width: 50%; /* Limit content width */
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: right; /* Aligns image to the right */
+    max-width: 50%;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px; /* Slightly rounded corners for the image */
+}
+
+/* Common Button Style */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.primary-btn {
+    background-color: #007bff; /* Blue */
+    color: #fff;
+    border: none;
+}
+
+.primary-btn:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    cursor: pointer;
+}
+
+.latest-news {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.latest-news h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.news-cards-grid {
+    display: grid; /* Uses CSS Grid for layout */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
+    gap: 30px; /* Space between cards */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.news-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    padding: 30px;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+}
+
+.news-card .icon-placeholder {
+    width: 60px;
+    height: 60px;
+    background-color: #e9ecef; /* Light gray background for icon */
+    border-radius: 50%; /* Makes it a circle */
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px; /* For potential icon font */
+    color: #007bff;
+}
+
+.news-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.news-card p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.news-card .read-more {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.news-card .read-more:hover {
+    text-decoration: underline;
+}
+.our-services {
+    background-color: #f0f4f8; /* A slightly different background */
+    padding: 60px 0;
+    text-align: center;
+}
+
+.our-services h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.service-item {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-5px);
+}
+
+.service-item .icon-circle {
+    width: 80px;
+    height: 80px;
+    background-color: #007bff; /* Blue background for icon */
+    border-radius: 50%;
+    margin: 0 auto 20px auto; /* Center the icon */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    color: #fff;
+}
+
+.service-item h3 {
+    font-size: 20px;
+    color: #333;
+}
+
+.appointment-banner {
+    background-image: linear-gradient(to right, #007bff, #0056b3); /* Blue gradient */
+    color: #fff;
+    padding: 50px 0;
+    text-align: center;
+    margin: 60px 0; /* Space above and below */
+}
+
+.appointment-banner h2 {
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+.secondary-btn {
+    background-color: #fff;
+    color: #007bff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+}
+
+.secondary-btn:hover {
+    background-color: #e9ecef;
+}
+
+.find-doctor {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.find-doctor h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.search-bar {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.search-bar input[type="text"] {
+    width: 400px; /* Adjust as needed */
+    padding: 12px 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px; /* Rounded on left */
+    font-size: 16px;
+    outline: none;
+}
+
+.search-bar .search-btn {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 0 5px 5px 0; /* Rounded on right */
+    cursor: pointer;
+}
+
+.doctor-profiles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.doctor-profile-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    padding: 20px;
+    text-align: center;
+}
+
+.doctor-profile-card img {
+    width: 100px; /* Adjust size */
+    height: 100px;
+    border-radius: 50%; /* Circular image */
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.doctor-profile-card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.doctor-profile-card p {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.doctor-profile-card .view-profile {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #333;
+    color: #f8f9fa;
+    padding: 60px 0 20px 0;
+}
+
+footer .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.footer-col h3 {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: #fff;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    color: #f8f9fa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #007bff;
+}
+
+.footer-col p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.social-icons a {
+    color: #f8f9fa;
+    font-size: 24px;
+    margin-right: 15px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #007bff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #555;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #aaa;
+}
+/* General mobile-friendly defaults */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', Arial, sans-serif;
+    box-sizing: border-box;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+  
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  /* Flex layouts for header, cards, etc. */
+  .header, .container, .footer-columns,
+  .hero-section .container, .services-grid,
+  .news-cards-grid, .doctor-profiles-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  nav ul {
+    display: flex;
+    gap: 24px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Responsive grid layouts */
+  .news-cards-grid,
+  .services-grid,
+  .doctor-profiles-grid,
+  .footer-columns {
+    gap: 24px;
+  }
+  
+  .news-card,
+  .service-item,
+  .doctor-profile-card,
+  .footer-col {
+    background: #fff;
+    padding: 16px;
+    border-radius: 8px;
+    flex: 1 1 30%;
+  }
+  
+  /* Buttons and inputs */
+  .btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+  }
+  .primary-btn { background: #1887D9; color: #fff; }
+  .secondary-btn { background: #D9184A; color: #fff; }
+  .search-btn { background: #3CBE36; color: #fff; }
+  
+  /* ----- Responsive adjustments ----- */
+  @media (max-width: 900px) {
+    .news-card,
+    .service-item,
+    .doctor-profile-card,
+    .footer-col {
+      flex: 1 1 45%;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .container,
+    .hero-section .container,
+    .footer-columns,
+    .doctor-profiles-grid,
+    .services-grid,
+    .news-cards-grid {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 16px;
+    }
+  
+    nav ul {
+      flex-direction: column;
+      gap: 12px;
+      background: #f9f9f9;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      width: 100%;
+      padding: 20px 0;
+      display: none;
+    }
+  
+    nav ul.active {
+      display: flex;
+    }
+  
+    .nav-toggle {
+      display: block;
+      background: none;
+      border: none;
+      font-size: 28px;
+      cursor: pointer;
+      position: absolute;
+      right: 24px;
+      top: 20px;
+    }
+  
+    header .container {
+      position: relative;
+    }
+  }
+  
+  /* Hide hamburger by default */
+  .nav-toggle {
+    display: none;
+  }
+
+  nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+  }
+  
+  .nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 600px) {
+    nav ul { 
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      left: 0; top: 60px; width: 100%;
+      background: #f9f9f9; padding: 20px 0;
+    }
+    nav ul.active {
+      display: flex;
+    }
+    .nav-toggle {
+      display: block;
+    }
+    header .container { position: relative; }
+  }
+  

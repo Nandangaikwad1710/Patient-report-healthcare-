@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Appointment Booking</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Patient Appointment Booking</h1>
+            <nav>
+                <a href="index.html">Report Generator</a>
+                <a href="appointment.html" class="active">Book Appointment</a>
+            </nav>
+        </header>
+        
+        <main>
+            <section class="form-section">
+                <h2>Book Your Appointment</h2>
+                <form id="appointmentForm" action="https://api.web3forms.com/submit" method="POST">
+                    <!-- Web3Forms Access Key - Replace with your actual key when deploying -->
+                    <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+                    <input type="hidden" name="subject" value="New Patient Appointment Request">
+                    <input type="hidden" name="from_name" value="Patient Appointment System">
+                    <input type="hidden" name="redirect" value="https://web3forms.com/success">
+                    
+                    <div class="form-group">
+                        <label for="patientName">Full Name</label>
+                        <input type="text" id="patientName" name="patientName" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="patientAge">Age</label>
+                            <input type="number" id="patientAge" name="patientAge" min="0" max="120" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="patientGender">Gender</label>
+                            <select id="patientGender" name="patientGender" required>
+                                <option value="">Select</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="patientContact">Contact Number</label>
+                        <input type="tel" id="patientContact" name="patientContact" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="patientEmail">Email</label>
+                        <input type="email" id="patientEmail" name="patientEmail" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="appointmentDate">Preferred Date</label>
+                        <input type="date" id="appointmentDate" name="appointmentDate" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="appointmentTime">Preferred Time</label>
+                        <select id="appointmentTime" name="appointmentTime" required>
+                            <option value="">Select Time Slot</option>
+                            <option value="09:00 AM">09:00 AM</option>
+                            <option value="10:00 AM">10:00 AM</option>
+                            <option value="11:00 AM">11:00 AM</option>
+                            <option value="12:00 PM">12:00 PM</option>
+                            <option value="02:00 PM">02:00 PM</option>
+                            <option value="03:00 PM">03:00 PM</option>
+                            <option value="04:00 PM">04:00 PM</option>
+                            <option value="05:00 PM">05:00 PM</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="appointmentType">Appointment Type</label>
+                        <select id="appointmentType" name="appointmentType" required>
+                            <option value="">Select Type</option>
+                            <option value="New Patient">New Patient</option>
+                            <option value="Follow-up">Follow-up</option>
+                            <option value="Consultation">Consultation</option>
+                            <option value="Emergency">Emergency</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="symptoms">Symptoms/Reason for Visit</label>
+                        <textarea id="symptoms" name="symptoms" rows="3" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="patientLocation">Your Location</label>
+                        <div class="location-container">
+                            <input type="text" id="patientLocation" name="patientLocation" readonly>
+                            <button type="button" id="getLocationBtn">Get Current Location</button>
+                        </div>
+                        <div id="locationStatus"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="notes">Additional Notes</label>
+                        <textarea id="notes" name="notes" rows="3"></textarea>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" id="bookAppointment">Book Appointment</button>
+                        <button type="reset" id="resetForm">Reset Form</button>
+                    </div>
+                </form>
+            </section>
+            
+            <section class="report-section">
+                <h2>Appointment Information</h2>
+                <div id="appointmentInfo">
+                    <p>Fill out the form to book your appointment with our healthcare professionals.</p>
+                    <p>Our team will review your request and confirm your appointment via email or phone.</p>
+                    <p>For emergency situations, please call our emergency hotline at <strong>1-800-HEALTH</strong>.</p>
+                    
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li>General Consultations</li>
+                        <li>Specialized Care</li>
+                        <li>Preventive Health Check-ups</li>
+                        <li>Follow-up Appointments</li>
+                        <li>Telemedicine Services</li>
+                    </ul>
+                    
+                    <h3>Appointment Guidelines</h3>
+                    <ol>
+                        <li>Please arrive 15 minutes before your scheduled appointment.</li>
+                        <li>Bring your identification and insurance information.</li>
+                        <li>If you need to cancel, please do so at least 24 hours in advance.</li>
+                        <li>Wear a mask during your visit for everyone's safety.</li>
+                    </ol>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2023 Patient Appointment System. All rights reserved.</p>
+        </footer>
+    </div>
+    
+    <script src="appointment.js"></script>
+</body>
+</html>
